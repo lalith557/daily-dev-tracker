@@ -1,9 +1,9 @@
 {
-  "collected_at_utc": "2026-12-17T22:23:13.282787+00:00",
+  "collected_at_utc": "2026-12-18T22:19:52.753605+00:00",
   "python_version": "3.12.16",
   "python_implementation": "CPython",
   "operating_system": "Linux",
-  "os_release": "7.0.0-1020-azure",
+  "os_release": "7.0.0-1021-aws",
   "architecture": "x86_64",
   "processor": ""
 }
